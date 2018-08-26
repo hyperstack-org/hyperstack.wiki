@@ -1,4 +1,4 @@
-# Hhyperloop to Hyperstack
+# Hyperloop to Hyperstack HS2
 
 ## Gemfile
 Update the gem files and remove any old 
