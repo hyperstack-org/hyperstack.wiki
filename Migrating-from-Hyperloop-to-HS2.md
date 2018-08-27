@@ -231,7 +231,6 @@ class HyperstackApiController < ApplicationController
 
     resource_request.delete('action')
     resource_request.delete('controller')
-    resource_request.delete('endpoint')
     resource_request.delete('format')
     resource_request.delete('timestamp')
     resource_request.delete('hyperstack_api') # your controller name
