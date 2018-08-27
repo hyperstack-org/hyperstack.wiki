@@ -227,14 +227,14 @@ class HyperstackApiController < ApplicationController
   include Hyperstack::Transport::RequestProcessor
 
   def create
-    resource_request = params
+    resource_request = params.parmit!.to_hash
 
     resource_request.delete('action')
     resource_request.delete('controller')
     resource_request.delete('endpoint')
     resource_request.delete('format')
     resource_request.delete('timestamp')
-    resource_request.delete('hyperstack_api')
+    resource_request.delete('hyperstack_api') # your controller name
 
     result = process_request(session.id, current_user, resource_request)
 
