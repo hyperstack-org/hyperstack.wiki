@@ -227,7 +227,7 @@ class HyperstackApiController < ApplicationController
   include Hyperstack::Transport::RequestProcessor
 
   def create
-    resource_request = params.parmit!.to_hash
+    resource_request = params.permit!.to_hash
 
     resource_request.delete('action')
     resource_request.delete('controller')
