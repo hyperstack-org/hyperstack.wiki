@@ -199,7 +199,7 @@ class NewModel < ApplicationRecord
 end
 ```
 
-## Remove old policy direcotie
+## Remove old policy directory
 * `$ git rm -r app/policies`
 
 ## Rename all Hyperloop models to the new Hyperstack
