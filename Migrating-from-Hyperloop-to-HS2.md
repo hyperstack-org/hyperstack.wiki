@@ -213,39 +213,4 @@ end
     global.ActionCable = ActionCable;
     ```
 
-## Install Model handlers if used
-* `$ bundle exec hyper-resource-installer`
-* `$ bundle exec hyper-business-installer`
-* `$ bundle exec hyper-gate-installer`
-
-## Install new controller
-__Suggestion__ Should be included in the _rails_ gem or if it can be used for other frameworks as well
-
-app/controllers/hyperloop_api_controller.rb
-```ruby
-class HyperstackApiController < ApplicationController
-  include Hyperstack::Transport::RequestProcessor
-
-  def create
-    resource_request = params.permit!.to_hash
-
-    resource_request.delete('action')
-    resource_request.delete('controller')
-    resource_request.delete('format')
-    resource_request.delete('timestamp')
-    resource_request.delete('hyperstack_api') # your controller name
-
-    result = process_request(session.id, current_user, resource_request)
-
-    respond_to do |format|
-      format.json { render json: result, status: (result.has_key?(:error) ? :unprocessable_entitiy : :ok) }
-    end
-  end
-end
-```
-
-## Add to routes
-__Suggestion__ This should also be included if the new controller `HyperstackApiController` is also embedded
-```ruby
-resources :hyperstack_api, only: [:create], defaults: {format: :json}
-```
+done
