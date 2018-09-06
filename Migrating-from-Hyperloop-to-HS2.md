@@ -4,19 +4,21 @@
 Update the gem files and remove any old 
 ```ruby
 gem 'opal', github: 'janbiedermann/opal', branch: 'es6_import_export'
-gem 'opal-autoloader', github: 'janbiedermann/opal-autoloader', branch: 'master'
-gem 'hyper-business', github: 'janbiedermann/hyper-business', branch: 'ulysses'
-gem 'hyper-gate', github: 'janbiedermann/hyper-gate', branch: 'ulysses'
-#gem 'hyper-international', github: 'janbiedermann/hyper-international', branch: 'ulysses'
-gem 'hyper-react', github: 'janbiedermann/hyper-react', branch: 'ulysses'
-gem 'hyper-resource', github: 'janbiedermann/hyper-resource', branch: 'ulysses'
-gem 'hyper-router', github: 'janbiedermann/hyper-router', branch: 'ulysses'
-#gem 'hyper-spectre', github: 'janbiedermann/hyper-spectre', branch: 'master'
-gem 'hyper-store', github: 'janbiedermann/hyper-store', branch: 'ulysses'
-gem 'hyper-transport-actioncable', github: 'janbiedermann/hyper-transport-actioncable', branch: 'ulysses'
-gem 'hyper-transport-store-redis', github: 'janbiedermann/hyper-transport-store-redis', branch: 'ulysses'
-gem 'hyper-transport', github: 'janbiedermann/hyper-transport', branch: 'ulysses'
 gem 'opal-webpack-compile-server', github: 'janbiedermann/opal-webpack-compile-server', branch: 'master'
+gem 'opal-autoloader', github: 'janbiedermann/opal-autoloader', branch: 'master'
+
+gem 'hyper-component', :git => 'https://github.com/hyperstack-org/hyperstack', :glob => 'ruby/hyper-component/*.gemspec', branch: 'ulysses'
+gem 'hyper-router', :git => 'https://github.com/hyperstack-org/hyperstack', :glob => 'ruby/hyper-router/*.gemspec', branch: 'ulysses'
+gem 'hyper-store', :git => 'https://github.com/hyperstack-org/hyperstack', :glob => 'ruby/hyper-store/*.gemspec', branch: 'ulysses'
+gem 'hyper-transport', :git => 'https://github.com/hyperstack-org/hyperstack', :glob => 'ruby/hyper-transport/*.gemspec', branch: 'ulysses'
+gem 'hyper-transport-actioncable', :git => 'https://github.com/hyperstack-org/hyperstack', :glob => 'ruby/hyper-transport-actioncable/*.gemspec', branch: 'ulysses'
+gem 'hyper-transport-store-redis', :git => 'https://github.com/hyperstack-org/hyperstack', :glob => 'ruby/hyper-transport-store-redis/*.gemspec', branch: 'ulysses'
+gem 'hyper-model', :git => 'https://github.com/hyperstack-org/hyperstack', :glob => 'ruby/hyper-model/*.gemspec', branch: 'ulysses'
+gem 'hyper-operation', :git => 'https://github.com/hyperstack-org/hyperstack', :glob => 'ruby/hyper-operation/*.gemspec', branch: 'ulysses'
+gem 'hyper-policy', :git => 'https://github.com/hyperstack-org/hyperstack', :glob => 'ruby/hyper-policy/*.gemspec', branch: 'ulysses'
+#gem 'hyper-international', github: 'janbiedermann/hyper-international', branch: 'ulysses'
+#gem 'hyper-spectre', github: 'janbiedermann/hyper-spectre', branch: 'master'
+
 ```
 
 Gems not needed (if not used) can be removed
