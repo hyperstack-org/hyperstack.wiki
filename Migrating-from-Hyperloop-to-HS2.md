@@ -186,7 +186,7 @@ else
 end
 ```
 
-Guard Server specific code in your models:
+Guard Server specific code in your models (this is unavoidable):
 ```ruby
 class NewModel < ApplicationRecord
   if RUBY_ENGINE != 'opal'
