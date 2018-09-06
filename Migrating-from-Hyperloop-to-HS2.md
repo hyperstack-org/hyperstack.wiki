@@ -174,22 +174,19 @@ stub the unsupported methods
 #  Abstract parent
 if RUBY_ENGINE == 'opal'
   class ApplicationRecord
-    def self.inherited(base)
-      base.include(HyperRecord)
-    end
+    include Hyperstack::Record::Mixin
   end
 else
   class ApplicationRecord < ActiveRecord::Base
+    include Hyperstack::Record::Mixin
     # when updating this part, also update the ApplicationRecord in app/models/application_record.rb
     # for rails eager loading in production, so production doesn't fail
     self.abstract_class = true
-    extend HyperRecord::ServerClassMethods
-    include GenericApp::WhereWithRequestParams
   end
 end
 ```
 
-To prevent code like this:
+Guard Server specific code in your models:
 ```ruby
 class NewModel < ApplicationRecord
   if RUBY_ENGINE != 'opal'
