@@ -1,4 +1,4 @@
-# Hyperloop to Hyperstack HS2
+# Do not follow these instructions - depreciated
 
 ## Gemfile
 Update the gem files and remove any old 
