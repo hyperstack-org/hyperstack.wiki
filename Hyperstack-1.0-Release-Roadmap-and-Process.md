@@ -12,7 +12,7 @@ The specific goals of the Hyperstack 1.0 release in addition to implementing the
 * Compatible with Opal 1.0
 * DSL generates React functional components
 
-> Note:  These are open to change... please feel free to discuss in the main hyperstack slack chat area.  [Join Hyperstack Slack Channel](https://join.slack.com/t/hyperstack-org/shared_invite/enQtNTg4NTI5NzQyNTYyLWQ4YTZlMGU0OGIxMDQzZGIxMjNlOGY5MjRhOTdlMWUzZWYyMTMzYWJkNTZmZDRhMDEzODA0NWRkMDM4MjdmNDE)
+> Note:  These are open to change... please feel free to discuss in the main hyperstack slack chat area or on specific github issues in question.  [Join Hyperstack Slack Channel](https://join.slack.com/t/hyperstack-org/shared_invite/enQtNTg4NTI5NzQyNTYyLWQ4YTZlMGU0OGIxMDQzZGIxMjNlOGY5MjRhOTdlMWUzZWYyMTMzYWJkNTZmZDRhMDEzODA0NWRkMDM4MjdmNDE)
 
 A lot of the above is complete, and there are production applications running on the [alpha1.5 release](https://github.com/hyperstack-org/hyperstack/issues?q=is%3Aopen+is%3Aissue+milestone%3Aalpha1.5).  the Major improvements and work to remaining to done includes:
 
