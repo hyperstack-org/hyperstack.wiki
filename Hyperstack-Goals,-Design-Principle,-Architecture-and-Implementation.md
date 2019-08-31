@@ -1,5 +1,3 @@
-## Hyperstack Goals, Design Principle, Architecture and Implementation
-
 **The goal of Hyperstack is to provide a highly productive set of runtime libraries and development tools for implementation of modern web and connected applications.**
 
 ### Hyperstack Design Principles
