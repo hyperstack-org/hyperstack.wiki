@@ -22,7 +22,7 @@ A lot of the above is complete, and there are production applications running on
 * Optional use of Redis to manage broadcast channels
 * Improved Hyperspec DSL and performance
 
-These are the major updates needed.  In addition there are other issues on github that will be closed as well.
+These are the major updates needed.  In addition there are other [issues on github](https://github.com/hyperstack-org/hyperstack/issues?q=project%3Ahyperstack-org%2F1+is%3Aopen) that will be closed as well.
 
 #### Other Features **Not** Currently Targeted for 1.0
 
