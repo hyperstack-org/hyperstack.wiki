@@ -14,11 +14,11 @@ The specific goals of the Hyperstack 1.0 release in addition to implementing the
 
 > Note:  These are open to change... please feel free to discuss in the main hyperstack slack chat area or on specific github issues in question.  [Join Hyperstack Slack Channel](https://join.slack.com/t/hyperstack-org/shared_invite/enQtNTg4NTI5NzQyNTYyLWQ4YTZlMGU0OGIxMDQzZGIxMjNlOGY5MjRhOTdlMWUzZWYyMTMzYWJkNTZmZDRhMDEzODA0NWRkMDM4MjdmNDE)
 
-A lot of the above is complete, and there are production applications running on the [alpha1.5 release](https://github.com/hyperstack-org/hyperstack/issues?q=is%3Aopen+is%3Aissue+milestone%3Aalpha1.5).  the Major improvements and work to remaining to done includes:
+A lot of the above is complete, and there are production applications running on the [alpha1.5 release](https://github.com/hyperstack-org/hyperstack/issues?q=is%3Aopen+is%3Aissue+milestone%3Aalpha1.5).  the major improvements and work remaining to done includes:
 
 * Improved website
 * More tutorials and examples
-* Rewrite of the HyperComponent - React wrapper to fully use React functional components 
+* Rewrite of the HyperComponent-React wrapper to fully use React functional components 
 * Optional use of Redis to manage broadcast channels
 * Improved Hyperspec DSL and performance
 
@@ -83,7 +83,7 @@ gem 'rails-hyperstack',
 
 #### Issues
 
-Every change to code or documentation is defined as at least one issue.  Issues are can have one or more labels to help determine the point of the issue, and decide if it will be included in the eventual 1.0 release.
+Every change to code or documentation is defined as at least one issue.  Issues have one or more labels to help determine the point of the issue, and decide if it will be included in the eventual 1.0 release.
 
 Anyone may raise an issue.  One of the core team will then label the issue appropriately.  If the issue needs general discussion it will be tagged with the `discussion` label.
 
